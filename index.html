@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Personal portfolio of Aamon, an aspiring front-end developer and creative digital maker."
+  >
+  <meta name="author" content="Aamon">
+  <meta name="theme-color" content="#081b29">
+
+  <title>PORTFOLIO — Aamon</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Boxicons -->
+  <link
+    href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/AD.png">
+</head>
+
+<body class="home-page">
+
+  <!-- =================================
+       SKIP LINK
+  ================================== -->
+  <a href="#main-content" class="skip-link">
+  </a>
+
+
+  <!-- =================================
+       LOADING SCREEN
+  ================================== -->
+  <div class="loader" aria-label="Loading" role="status">
+    <div class="loader-mark">A<span>.</span></div>
+
+    <div class="loader-line">
+      <i></i>
+    </div>
+
+    <p>PREPARING EXPERIENCE</p>
+  </div>
+
+
+  <!-- =================================
+       AMBIENT BACKGROUND
+  ================================== -->
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+
+  <!-- =================================
+       HEADER & NAVIGATION
+  ================================== -->
+  <header class="site-header">
+
+    <!-- Brand -->
+    <a
+      class="brand"
+      href="index.html"
+      aria-label="Aamon home"
+    >
+      A<span>.</span>
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Buka navigasi"
+      aria-expanded="false"
+      aria-controls="primary-navigation"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Navigation -->
+    <nav
+      class="nav-links"
+      id="primary-navigation"
+      aria-label="Navigasi utama"
+    >
+      <a class="active" href="index.html" aria-current="page">
+        Home
+      </a>
+
+      <a href="profile.html">Profil</a>
+
+      <a href="project.html">Project</a>
+
+      <a href="portfolio.html">Portofolio</a>
+
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Theme Switcher -->
+    <button
+      class="theme-toggle"
+      type="button"
+      aria-label="Ganti tema"
+    >
+      <span class="theme-icon" aria-hidden="true">☾</span>
+    </button>
+
+  </header>
+
+
+  <!-- =================================
+       MAIN CONTENT
+  ================================== -->
+  <main id="main-content" class="home-hero">
+
+    <!-- =================================
+         HERO TEXT
+    ================================== -->
+    <section class="hero-copy" aria-labelledby="hero-title">
+
+      <p class="eyebrow">
+        <span class="status-dot"></span>
+        CREATIVE DIGITAL SPACE · 2026
+      </p>
+
+      <h1 id="hero-title">
+        Ideas into<br>
+        <span class="gradient-text">experiences.</span>
+      </h1>
+
+      <p class="hero-description">
+        Halo, aku <strong>Aamon</strong>. Student, aspiring
+        front-end developer, and visual enthusiast.
+        I build things for the web and explore ideas
+        through design.
+      </p>
+
+      <!-- Hero Buttons -->
+      <div class="hero-actions">
+
+        <a class="button button-primary" href="profile.html">
+          Explore profile
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a class="text-link" href="portfolio.html">
+          See selected works
+          <span aria-hidden="true">↗</span>
+        </a>
+
+      </div>
+
+
+      <!-- Hero Statistics -->
+      <div class="hero-meta">
+
+        <div>
+          <strong>01</strong>
+          <span>DESIGN MINDSET</span>
+        </div>
+
+        <div>
+          <strong>02</strong>
+          <span>CODE & CREATE</span>
+        </div>
+
+        <div>
+          <strong>03</strong>
+          <span>ALWAYS LEARNING</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         HERO VISUAL
+    ================================== -->
+    <section
+      class="hero-art"
+      aria-label="Personal portrait"
+    >
+
+      <!-- Decorative Orbits -->
+      <div class="art-orbit orbit-a" aria-hidden="true"></div>
+      <div class="art-orbit orbit-b" aria-hidden="true"></div>
+
+
+      <!-- Main Portrait Card -->
+      <div class="art-card">
+
+        <!-- Portrait Image -->
+        <div class="portrait-shape">
+          <img
+            src="assets/images/amon.jpeg"
+            alt="Portrait of Aamon"
+            class="hero-portrait"
+          >
+        </div>
+
+        <!-- Gradient and Visual Overlays
+             are handled by CSS pseudo-elements -->
+
+        <!-- Card Heading -->
+        <span class="art-kicker">
+          PERSONAL PORTFOLIO
+        </span>
+
+        <!-- Card Name -->
+        <span class="art-name">
+          AAMON<br>
+          <small>FRONT-END DEV / CREATIVE</small>
+        </span>
+
+        <!-- Card Index -->
+        <span class="art-index">
+          2026 — 01
+        </span>
+
+      </div>
+
+
+      <!-- =================================
+           FLOATING TAGS
+           Outside art-card so they can
+           appear above every visual layer.
+      ================================== -->
+
+      <span class="floating-tag tag-top">
+        DESIGN × DEVELOPMENT
+      </span>
+
+      <span class="floating-tag tag-bottom">
+        MADE WITH CURIOSITY ✳
+      </span>
+
+    </section>
+
+
+    <!-- =================================
+         SCROLL INDICATOR
+    ================================== -->
+    <a
+      class="scroll-cue"
+      href="profile.html"
+      aria-label="Scroll to explore profile"
+    >
+      <span aria-hidden="true"></span>
+      SCROLL TO EXPLORE
+    </a>
+
+  </main>
+
+
+  <!-- =================================
+       JAVASCRIPT
+  ================================== -->
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
